@@ -1,7 +1,7 @@
 from functools import cache
 
 class Solution:
-    def maxProfit(self, k: int, prices: List[int]) -> int:
+    def maxProfit(self, k: int, prices: list[int]) -> int:
 
         @cache
         def dp(day, holding, k):
