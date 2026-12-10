@@ -2,7 +2,7 @@
 
 # Algorithms Final Project: Best Time to Buy and Sell Stock IV
 
-CSC220 final project by Nishat Salsabeel, Tawseef Jadid, Fahim Taleb and Khalid Sobajo.
+CSC220 final project by Nishat Salsabeel, Tawseef Jadid, and Fahim Taleb.
 
 We solve [LeetCode 188](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/description/) with recursion, speed it up with dynamic programming (DP), and then add our own twist: a daily cost for holding the stock.
 
