@@ -111,4 +111,4 @@ sys.setrecursionlimit(10_000)
 
 ## AI use
 
-We used Claude to write the test and benchmark scripts, draft this README, make our presentation slides, and help explain the problem, time complexity and edge cases.
+We used Claude to draft this README, help make our presentation slides, and help explain the problem, time complexity and edge cases.
