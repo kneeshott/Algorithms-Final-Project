@@ -4,10 +4,12 @@
 class Solution:
     def maxProfit(self, k: int, prices: list[int]) -> int:
         total_days = len(prices)
-
+        
         def maxProfitCurrentDay(day, transactions, holding):
+            #no days left means no more options to choose for the day:
             if day == total_days:
                 return 0
+            #reached maximum number of transactions, and there is nothing left to sell: no more transactions allowed:
             if transactions == k and not holding:
                 return 0
             
