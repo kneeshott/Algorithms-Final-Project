@@ -14,15 +14,15 @@ class Solution:
                 return 0
             
             #option 1: keep holding/do nothing
-            current_best_option = maxProfitCurrentDay(day + 1, transactions, holding)
+            max_profit = maxProfitCurrentDay(day + 1, transactions, holding)
 
             #option 2: sell
             if holding:
-                current_best_option = max(current_best_option, prices[day] + maxProfitCurrentDay(day + 1, transactions + 1, False))
+                max_profit = max(max_profit, prices[day] + maxProfitCurrentDay(day + 1, transactions + 1, False))
             #option 3: buy
             elif transactions < k:
-                current_best_option = max(current_best_option, maxProfitCurrentDay(day + 1, transactions, True) - prices[day])
+                max_profit = max(max_profit, maxProfitCurrentDay(day + 1, transactions, True) - prices[day])
             
-            return current_best_option
+            return max_profit
 
         return maxProfitCurrentDay(0, 0, False)
